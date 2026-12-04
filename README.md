@@ -1,4 +1,4 @@
-# subdomain-enumerator
+
 # subdomain-enumerator
 
 A fast, dependency-free subdomain enumerator written in Python. It combines **certificate transparency logs (crt.sh)** with **multithreaded DNS brute-forcing**, and it detects wildcard DNS so your results aren't flooded with false positives.
